@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import { Mail, MapPin, Phone, Send, ShieldCheck } from "lucide-react";
 import { z } from "zod";
+import { companyAddress, companyMapEmbedUrl, companyMapUrl } from "@/app/lib/company";
 import { submitToWeb3Forms } from "@/app/lib/web3forms";
 
 /* =========================================================
@@ -11,26 +12,10 @@ import { submitToWeb3Forms } from "@/app/lib/web3forms";
 
 const COMPANY_NAME = "THE PACK HUB PVT. LTD.";
 
-const ADDRESS =
-  "913 KHASRA INDUSTRIAL AREA, BAZIDPUR SABOLI SONIPAT HARYANA-131029";
-
 const PHONE_1 = "+919650033010";
 const PHONE_2 = "+918233040303";
 
 const EMAIL = "thepackhub@gmail.com";
-
-/* =========================================================
-   EXACT GOOGLE MAPS LOCATION PROVIDED BY YOU
-========================================================= */
-
-const MAP_EMBED_URL =
-  "https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d27946.55772119408!2d77.07369425948546!3d28.888845984669956!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1s%20913%20KHASRA%20INDUSTRIAL%20AREA%2C%20BAZIDPUR%20SABOLI%20SONIPAT%20HARYANA-131029!5e0!3m2!1sen!2sin!4v1791188096594!5m2!1sen!2sin";
-
-/*
-  This opens Google Maps for The Pack Hub.
-*/
-const MAP_URL =
-  "https://www.google.com/maps/search/?api=1&query=The%20Pack%20Hub";
 
 /* =========================================================
    ZOD VALIDATION
@@ -389,7 +374,7 @@ export default function ContactUsPage() {
                 ================================================= */}
 
                 <a
-                  href={MAP_URL}
+                  href={companyMapUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="group relative overflow-hidden p-7 transition-all duration-500 hover:bg-[#49308F]/[0.025] sm:p-9"
@@ -414,7 +399,7 @@ export default function ContactUsPage() {
                     </h4>
 
                     <p className="mt-5 text-sm leading-7 text-black/55">
-                      ADD:- {ADDRESS}
+                      ADD:- {companyAddress}
                     </p>
 
                     <div className="mt-7 flex items-center gap-2 text-[10px] font-bold uppercase tracking-[0.15em] text-[#49308F]">
@@ -505,7 +490,7 @@ export default function ContactUsPage() {
                     FORM
                 ================================================= */}
 
-                <form onSubmit={handleSubmit} noValidate className="space-y-6">
+                <form id="quote" onSubmit={handleSubmit} noValidate className="scroll-mt-32 space-y-6">
                   {/* FIRST + LAST NAME */}
 
                   <div className="grid gap-6 sm:grid-cols-2">
@@ -753,8 +738,7 @@ export default function ContactUsPage() {
             </h2>
 
             <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-black/55 sm:text-base">
-              Find {COMPANY_NAME} at our office in Bazidpur Saboli, Sonipat,
-              Haryana.
+              Find {COMPANY_NAME} in Bawana, Delhi.
             </p>
           </div>
 
@@ -769,7 +753,7 @@ export default function ContactUsPage() {
               {/* EXACT MAP PROVIDED BY USER */}
 
               <iframe
-                src={MAP_EMBED_URL}
+                src={companyMapEmbedUrl}
                 width="100%"
                 height="500"
                 style={{ border: 0 }}
@@ -785,7 +769,7 @@ export default function ContactUsPage() {
               ================================================= */}
 
               <div className="absolute bottom-4 left-4 max-w-sm sm:bottom-6 sm:left-6">
-                <a href={MAP_URL} target="_blank" rel="noopener noreferrer">
+                <a href={companyMapUrl} target="_blank" rel="noopener noreferrer">
                   <div className="rounded-2xl border border-white/20 bg-black/85 p-5 shadow-2xl backdrop-blur-md transition-all duration-300 hover:bg-[#49308F]/95 sm:p-6">
                     <div className="flex items-start gap-4">
                       <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#D4AF37] text-black">
@@ -798,7 +782,7 @@ export default function ContactUsPage() {
                         </p>
 
                         <p className="mt-2 text-xs leading-5 text-white/75">
-                          ADD:- {ADDRESS}
+                          ADD:- {companyAddress}
                         </p>
 
                         <p className="mt-3 text-[9px] font-bold uppercase tracking-[0.15em] text-white">

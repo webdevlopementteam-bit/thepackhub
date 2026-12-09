@@ -1,3 +1,5 @@
+import Link from "next/link";
+import { companyPhone } from "@/app/lib/company";
 import {
   BlogPostLayout,
   Callout,
@@ -14,6 +16,12 @@ export const metadata = {
   title: "Best Eco Friendly Packaging Supplier in India | The Pack Hub",
   description:
     "The Pack Hub is a trusted eco friendly packaging supplier for ecommerce brands in India. Biodegradable, custom-printed, and courier-proof packaging solutions.",
+  keywords: [
+    "Eco Friendly Packaging Supplier in India",
+    "Eco Friendly Packaging Supplier for Ecommerce Brands",
+    "Eco Friendly Packaging India",
+    "Eco Friendly Packaging Exporter India",
+  ],
   alternates: {
     canonical: "/blog/eco-friendly-packaging-supplier-in-india",
   },
@@ -87,7 +95,9 @@ export default function EcoFriendlyPackagingSupplierBlog() {
 
         <P>{"Buyers today — especially younger ones — care deeply about sustainability. They want to support brands that care about the planet. If your packaging does not reflect that, you lose trust. And trust is everything in ecommerce."}</P>
 
-        <P>{"That is why finding the right eco friendly packaging supplier — and more specifically, a reliable eco friendly packaging supplier for ecommerce brands — has become one of the most important decisions for Indian sellers in 2026. The good news? The right supplier does not just help you go green — it helps you build a stronger, more trusted brand."}</P>
+        <P>
+          Choosing an <strong>Eco Friendly Packaging Supplier in India</strong> starts with finding materials that protect your products in transit. An <strong>Eco Friendly Packaging Supplier for Ecommerce Brands</strong> can also help you choose sizes and print options that fit your brand.
+        </P>
 
         <P>{"In this guide, we will walk you through everything — what eco friendly packaging really means, how to choose the right supplier, and how The Pack Hub is helping ecommerce brands across India make the switch confidently."}</P>
 
@@ -104,7 +114,9 @@ export default function EcoFriendlyPackagingSupplierBlog() {
 
         <P>{"The Indian government banned single-use plastics in 2022. Global buyers are asking for sustainability certificates. And customers — especially on platforms like Instagram and Meesho — are actively choosing brands that use green packaging."}</P>
 
-        <P>{"Here is what the numbers say: India's sustainable packaging market crossed USD 10 billion in 2025 and is growing fast. The demand for eco friendly packaging India is being driven by government regulations, rising consumer awareness, and the explosive growth of D2C ecommerce. Globally, the eco friendly packaging market is projected to reach USD 536 billion by 2035."}</P>
+        <P>
+          Our <strong>Eco Friendly Packaging India</strong> market overview below covers consumer demand, export requirements, and D2C growth. Read about <Link href="/sustainability" className="font-semibold text-[#49308F] underline underline-offset-4">our approach to sustainability</Link> as you compare materials.
+        </P>
 
         <P>{"For ecommerce brands, this is not just about the environment. It is about staying relevant, building customer loyalty, and avoiding penalties from future regulations."}</P>
 
@@ -225,7 +237,15 @@ export default function EcoFriendlyPackagingSupplierBlog() {
 
         <Item title={"Custom Packaging Solutions"}>{"For brands with specific requirements — a unique size, a special material, a custom design — The Pack Hub builds packaging around your exact needs."}</Item>
 
-        <P>{"If you are a food or bakery ecommerce brand looking for a trusted eco friendly packaging supplier for ecommerce brands in India, The Pack Hub is worth speaking to."}</P>
+        <P>
+          Browse our <Link href="/product" className="font-semibold text-[#49308F] underline underline-offset-4">bakery and food packaging products</Link> to compare formats and sizes.
+        </P>
+
+        <H3><strong>Eco Friendly Packaging Exporter India</strong></H3>
+
+        <P>
+          The Pack Hub supplies paper-based bakery and food packaging to international buyers. Ask about available formats, order quantities, and lead times for your destination.
+        </P>
 
         <H2>{"Eco Friendly Packaging India — What the Market Looks Like Today"}</H2>
 
@@ -306,7 +326,20 @@ export default function EcoFriendlyPackagingSupplierBlog() {
 
         <P>{"Get in touch with The Pack Hub today — explore their product range, request samples, and take the first step toward packaging that your customers will notice, appreciate, and talk about."}</P>
 
-        <P>{"Your brand deserves packaging that says something good about you. Make it count."}</P>
+        <div className="mt-6 flex flex-wrap gap-3">
+          <Link
+            href="/contact#quote"
+            className="rounded-full bg-[#49308F] px-6 py-2.5 font-semibold text-white hover:bg-[#38236e]"
+          >
+            Get a Quote
+          </Link>
+          <a
+            href={`tel:${companyPhone}`}
+            className="rounded-full border border-[#49308F] px-6 py-2.5 font-semibold text-[#49308F] hover:bg-[#38236e] hover:text-white"
+          >
+            Call Now
+          </a>
+        </div>
     </BlogPostLayout>
   );
 }

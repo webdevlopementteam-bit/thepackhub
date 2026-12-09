@@ -2,7 +2,6 @@
 
 import { useEffect, useState } from "react";
 import Image from "next/image";
-import Link from "next/link";
 
 const images = [
   {
@@ -101,52 +100,6 @@ export default function Hero() {
         </button>
       </div>
 
-      {/* CONTENT */}
-      <div className="relative m-0 -mt-1 bg-white px-3 pb-4 sm:px-6 sm:pb-6 md:px-10">
-        <div className="mx-auto w-full max-w-7xl">
-          <div className="relative overflow-hidden rounded-2xl border border-blue-100 bg-gradient-to-br from-white to-blue-50 px-5 py-6 shadow-[0_8px_30px_rgba(30,64,175,0.08)] sm:px-8 sm:py-7 md:px-10 md:py-8">
-            {/* Decorative Shapes */}
-            <div className="absolute -right-16 -top-16 h-36 w-36 rounded-full bg-blue-100/60" />
-            <div className="absolute -bottom-20 -left-16 h-36 w-36 rounded-full bg-blue-50" />
-
-            <div className="relative z-10">
-              <h1 className="text-2xl font-bold leading-tight text-blue-950 sm:text-3xl md:text-4xl">
-                Best Packaging Solutions Company in India
-              </h1>
-
-              <p className="mt-3 text-sm leading-6 text-slate-600 sm:text-base sm:leading-7 md:text-lg md:leading-8">
-                <strong className="font-semibold text-blue-950">
-                  The Pack Hub,
-                </strong>{" "}
-                established in 2022, is a well-known manufacturer, exporter, and
-                supplier of a wide range of bakery packaging products. As a{" "}
-                <Link
-                  href="/contact"
-                  className="font-semibold text-[#49308F] underline underline-offset-4 hover:text-blue-800"
-                >
-                  Best Packaging Solutions Company in India
-                </Link>
-                , we offer our clients a
-                quality range of Baking Cup Paper, Wrapping Sheets, Printed Cake
-                Boxes, and Cake Base Gold. These products are manufactured using
-                quality raw materials by our skilled team in accordance with
-                industry standards, ensuring practical and reliable packaging
-                solutions for diverse business needs.
-              </p>
-
-              <div className="mt-5 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-                <Link
-                  href="/about-us"
-                  className="inline-flex w-fit items-center gap-2 rounded-full bg-[#49308F] px-7 py-3 text-sm font-semibold text-white shadow-md shadow-blue-700/20 transition-all duration-300 hover:-translate-y-1 hover:bg-blue-800"
-                >
-                  Discover More
-                  <span className="text-lg">→</span>
-                </Link>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
     </section>
   );
 }
