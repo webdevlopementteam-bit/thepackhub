@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { companyPhone } from "@/app/lib/company";
+import ecoFriendlyImage from "../../../../../public/blog/eco-friendly.jpeg";
 import {
   BlogPostLayout,
   Callout,
@@ -80,11 +81,31 @@ const faqs = [
   },
 ];
 
+function QuoteActions() {
+  return (
+    <div className="mt-6 flex flex-wrap gap-3">
+      <Link
+        href="/contact#quote"
+        className="rounded-full bg-[#49308F] px-6 py-2.5 font-semibold text-white hover:bg-[#38236e]"
+      >
+        Get Quote
+      </Link>
+      <a
+        href={`tel:${companyPhone}`}
+        className="rounded-full border border-[#49308F] px-6 py-2.5 font-semibold text-[#49308F] hover:bg-[#38236e] hover:text-white"
+      >
+        Call Now
+      </a>
+    </div>
+  );
+}
+
 export default function EcoFriendlyPackagingSupplierBlog() {
   return (
     <BlogPostLayout
       title={"How to Choose the Best Eco Friendly Packaging Supplier in India for Ecommerce Brands in 2026"}
       date="October 16, 2026"
+      cover={{ src: ecoFriendlyImage, alt: "Eco-friendly packaging for ecommerce brands" }}
       faqs={faqs}
     >
         <H2>{"Introduction"}</H2>
@@ -100,6 +121,8 @@ export default function EcoFriendlyPackagingSupplierBlog() {
         </P>
 
         <P>{"In this guide, we will walk you through everything — what eco friendly packaging really means, how to choose the right supplier, and how The Pack Hub is helping ecommerce brands across India make the switch confidently."}</P>
+
+        <QuoteActions />
 
         <Callout title={"Quick Answer"}>
           <p>{"What should I look for in an eco friendly packaging supplier in India?"}</p>
@@ -326,20 +349,7 @@ export default function EcoFriendlyPackagingSupplierBlog() {
 
         <P>{"Get in touch with The Pack Hub today — explore their product range, request samples, and take the first step toward packaging that your customers will notice, appreciate, and talk about."}</P>
 
-        <div className="mt-6 flex flex-wrap gap-3">
-          <Link
-            href="/contact#quote"
-            className="rounded-full bg-[#49308F] px-6 py-2.5 font-semibold text-white hover:bg-[#38236e]"
-          >
-            Get a Quote
-          </Link>
-          <a
-            href={`tel:${companyPhone}`}
-            className="rounded-full border border-[#49308F] px-6 py-2.5 font-semibold text-[#49308F] hover:bg-[#38236e] hover:text-white"
-          >
-            Call Now
-          </a>
-        </div>
+        <QuoteActions />
     </BlogPostLayout>
   );
 }

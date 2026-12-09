@@ -12,7 +12,7 @@ const blogs = [
   {
     title:
       "Best Packaging Manufacturer for Export From India: The Complete Guide for 2026",
-    image: "/blog/img1.webp",
+    image: "/blog/best-packaging.jpeg",
     description:
       "Looking for the best packaging manufacturer for export from India? The Pack Hub offers export-grade bakery packaging, custom solutions & consistent quality.",
     date: "October 16, 2026",
@@ -22,7 +22,7 @@ const blogs = [
   {
     title:
       "How to Choose the Best Eco Friendly Packaging Supplier in India for Ecommerce Brands in 2026",
-    image: "/blog/img3.webp",
+    image: "/blog/eco-friendly.jpeg",
     description:
       "The Pack Hub is a trusted eco friendly packaging supplier for ecommerce brands in India. Biodegradable, custom-printed, and courier-proof packaging solutions.",
     date: "October 16, 2026",

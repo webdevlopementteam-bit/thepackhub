@@ -1,3 +1,4 @@
+import exportPackagingImage from "../../../../../public/blog/best-packaging.jpeg";
 import {
   BlogPostLayout,
   Faqs,
@@ -66,6 +67,7 @@ export default function BestPackagingManufacturerForExportBlog() {
     <BlogPostLayout
       title={"Best Packaging Manufacturer for Export From India: The Complete Guide for 2026"}
       date="October 16, 2026"
+      cover={{ src: exportPackagingImage, alt: "Packaging for export from India" }}
       faqs={faqs}
     >
         <P>{"Imagine this — your product travels thousands of kilometres, clears customs, reaches a buyer in Germany or Dubai, and the first thing they see is a crushed box. That one moment can cost you the entire order, and sometimes the entire relationship."}</P>

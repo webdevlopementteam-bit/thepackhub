@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { CalendarDays, User } from "lucide-react";
 
@@ -141,7 +142,18 @@ export function Faqs({ faqs }) {
 }
 
 // faqs is used only for the FAQ schema; place <Faqs /> in the content.
-export function BlogPostLayout({ title, date, faqs, children }) {
+export function BlogCover({ src, alt }) {
+  return (
+    <Image
+      src={src}
+      alt={alt}
+      sizes="(max-width: 639px) calc(100vw - 40px), (max-width: 895px) calc(100vw - 64px), 832px"
+      className="mb-8 h-auto w-full rounded-2xl"
+    />
+  );
+}
+
+export function BlogPostLayout({ title, date, faqs, cover, children }) {
   return (
     <main className="min-h-screen overflow-hidden bg-white">
       {faqs?.length > 0 && (
@@ -203,6 +215,7 @@ export function BlogPostLayout({ title, date, faqs, children }) {
           ARTICLE
       ===================================================== */}
       <article className="mx-auto max-w-4xl px-5 py-12 text-[15px] leading-7 text-black/70 sm:px-8 sm:text-base sm:leading-8 lg:py-16">
+        <BlogCover {...cover} />
         {children}
       </article>
     </main>

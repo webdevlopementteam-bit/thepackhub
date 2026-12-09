@@ -1,5 +1,7 @@
 import Link from "next/link";
 import { CalendarDays, User } from "lucide-react";
+import { BlogCover } from "@/components/BlogPost";
+import retailPackagingImage from "../../../../../public/blog/img2.webp";
 
 export const metadata = {
   title:
@@ -190,6 +192,7 @@ export default function RetailVsWholesalePackagingBlog() {
           ARTICLE
       ===================================================== */}
       <article className="mx-auto max-w-4xl px-5 py-12 text-[15px] leading-7 text-black/70 sm:px-8 sm:text-base sm:leading-8 lg:py-16">
+        <BlogCover src={retailPackagingImage} alt="Retail and wholesale packaging" />
         <p>
           If you&apos;re running a business and wondering which type of
           packaging you actually need — retail or wholesale — you&apos;re in the
